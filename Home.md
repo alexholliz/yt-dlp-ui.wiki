@@ -1,7 +1,5 @@
 Documentation for yt-dlp-ui. The sidebar lists the documentation for specific topics.
 
-
-***
 ## What this project is
 
 A self-hosted web UI for managing yt-dlp downloads with intelligent playlist handling.
