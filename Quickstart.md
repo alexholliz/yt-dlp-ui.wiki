@@ -121,4 +121,4 @@ docker-compose logs -f yt-dlp-ui
 - [ ] Monitor download status
 - [ ] View downloaded videos
 
-See the full [README](README.md) and [Development Guide](DEVELOPMENT.md) for more information!
+See the [GitHub Repository](https://github.com/alexholliz/yt-dlp-ui) and [Development Guide](Development) for more information!

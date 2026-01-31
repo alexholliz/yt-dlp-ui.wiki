@@ -7,14 +7,14 @@
 - Builds and publishes Docker images to ghcr.io (only on `main` pushes)
 - Supports multi-architecture builds (amd64, arm64)
 
-✅ **Documentation**: `CI_CD_GUIDE.md`
+✅ **Documentation**: See the [CI/CD Guide](CI-CD-Guide) page
 - Complete setup instructions
 - Branch protection configuration
 - Troubleshooting guide
 
 ✅ **Updated Files**:
 - `package.json` - Added test and lint scripts
-- `README.md` - Added CI/CD badge and contributing section
+- README.md - Added CI/CD badge and contributing section
 
 ## Next Steps
 
@@ -161,13 +161,15 @@ ghcr.io/<username>/yt-dlp-ui:main-abc1234
 .github/
   workflows/
     build-and-test.yml    # Main workflow file
-CI_CD_GUIDE.md            # Detailed documentation  
-PIPELINE_SETUP.md         # This file - quick reference
 ```
+
+**Documentation**:
+- [CI/CD Guide](CI-CD-Guide) - Detailed documentation
+- [CI/CD Checklist](https://github.com/alexholliz/yt-dlp-ui/blob/main/CI_CD_CHECKLIST.md) - Deployment verification (in main repo)
 
 ## Need Help?
 
-See the full [CI_CD_GUIDE.md](CI_CD_GUIDE.md) for:
+See the full [CI/CD Guide](CI-CD-Guide) for:
 - Detailed workflow explanation
 - Branch protection setup
 - Adding real tests

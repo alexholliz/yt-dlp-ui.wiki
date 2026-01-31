@@ -136,4 +136,4 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 
 ## Roadmap
 
-See README.md for planned features.
+See the [GitHub Repository](https://github.com/alexholliz/yt-dlp-ui) and [Project State](https://github.com/alexholliz/yt-dlp-ui/blob/main/PROJECT_STATE.md) for planned features.
